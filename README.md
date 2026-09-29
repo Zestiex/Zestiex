@@ -4,7 +4,7 @@
 Python backend development. Planning to polish Python basics, dive deeper into backend systems, and later expand into frontend tools like TypeScript and low-level languages like C/C++ or Go.
 
 ### Currently Focusing On
-`Wutil` — a standalone, single-file employee management utility written in Python with no external database dependencies.
+`None` — So far i am not focused on any repo specifictly.
 
 ### Things You Can Ask Me About
 - Game design
