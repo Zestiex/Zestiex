@@ -13,7 +13,7 @@ Python backend development. Planning to polish Python basics, dive deeper into b
 - Games like Minecraft and Roblox
 
 > [!NOTE]
-> - **Python Libraries:** Pygame, Turtle, Disnake
+> - **Python Libraries:** Pygame, Turtle, Disnake, Pyside6
 > - **Contact:** Discord (`zestiex.py`)
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
