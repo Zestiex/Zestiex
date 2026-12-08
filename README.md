@@ -16,4 +16,6 @@ Python backend development. Planning to polish Python basics, dive deeper into b
 > - **Python Libraries:** Pygame, Turtle, Disnake, Pyside6
 > - **Contact:** Discord (`zestiex.py`)
 
+> [!WARNING]
+> I AM A VIBECODER!!!
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
