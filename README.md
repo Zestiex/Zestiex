@@ -1,7 +1,7 @@
 # Hi, I'm Arg3M1a!
 
 > [!WARNING]
-> I AM A VIBECODER!!!
+> I AM A VIBECODER!!! I USE AI TO VIBECODE MINECRAFT MODS
 > 
 
 ### Currently Learning
